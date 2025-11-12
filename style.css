@@ -1,0 +1,153 @@
+body {
+  margin: 0;
+  font-family: 'Montserrat', sans-serif;
+  background: linear-gradient(180deg, #fff5f7, #ffffff);
+  color: #2c3e50;
+}
+
+header {
+  background: linear-gradient(135deg, #ff6f91, #ff9671, #ffc75f);
+  padding: 20px 0 40px;
+  text-align: center;
+  color: white;
+}
+
+header h1 {
+  font-size: 2.5rem;
+  letter-spacing: 2px;
+}
+
+nav ul {
+  list-style: none;
+  padding: 0;
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+nav a {
+  text-decoration: none;
+  color: #fff;
+  font-weight: bold;
+  font-size: 1.1rem;
+}
+
+nav a:hover {
+  color: #ffeaa7;
+  text-shadow: 0 0 10px #fff;
+}
+
+.banner h2 {
+  margin-top: 1em;
+  font-size: 2rem;
+  color: white;
+}
+
+.banner p {
+  color: #fff;
+  font-size: 1.2rem;
+}
+
+section {
+  padding: 50px 20px;
+  text-align: center;
+}
+
+/* Menu Section */
+.menu-list {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 25px;
+}
+
+.food {
+  background: white;
+  border-radius: 15px;
+  padding: 20px;
+  width: 230px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease;
+}
+
+.food:hover {
+  transform: scale(1.05);
+}
+
+.food img {
+  width: 100%;
+  border-radius: 10px;
+}
+
+.food button {
+  background: #ff6f91;
+  border: none;
+  color: white;
+  padding: 10px 15px;
+  border-radius: 25px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.food button:hover {
+  background: #ff9671;
+}
+
+/* Cart */
+.cart {
+  background: #fff0f5;
+  padding: 30px;
+  border-radius: 20px;
+  width: 80%;
+  margin: 20px auto;
+  box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+}
+
+.cart ul {
+  list-style: none;
+  padding: 0;
+}
+
+.checkout-btn {
+  background: linear-gradient(90deg, #ff9671, #ff6f91);
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 30px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.checkout-btn:hover {
+  background: linear-gradient(90deg, #ff6f91, #ff9671);
+}
+
+/* Contact */
+.contact form {
+  max-width: 400px;
+  margin: auto;
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.contact button {
+  background: linear-gradient(90deg, #ff6f91, #ff9671);
+  color: white;
+  border: none;
+  padding: 10px;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+/* Footer */
+footer {
+  background: linear-gradient(90deg, #ff6f91, #ff9671);
+  color: white;
+  text-align: center;
+  padding: 20px;
+}

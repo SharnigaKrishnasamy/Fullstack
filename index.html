@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>🍔 Foodify - Order & Enjoy</title>
+  <link href="https://fonts.googleapis.com/css?family=Montserrat:700,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <h1>🍔 Foodify</h1>
+    <nav>
+      <ul>
+        <li><a href="#menu">🍕 Menu</a></li>
+        <li><a href="#about">📖 About</a></li>
+        <li><a href="#services">🚴‍♂️ Services</a></li>
+        <li><a href="#contact">📞 Contact</a></li>
+      </ul>
+    </nav>
+    <div class="banner">
+      <h2>Delicious Food Delivered Fast 🚀</h2>
+      <p>Fresh • Hot • Tasty 😋</p>
+    </div>
+  </header>
+
+  <!-- MENU SECTION -->
+  <section id="menu" class="menu">
+    <h2>🍽️ Our Menu</h2>
+    <div class="menu-list">
+      <div class="food">
+        <img src="PA.jpeg" alt="Pizza">
+        <h3>Margherita Pizza</h3>
+        <p>₹250</p>
+        <button onclick="addToCart('Margherita Pizza', 250)">Add to Cart 🛒</button>
+      </div>
+      <div class="food">
+        <img src="BR.jpeg" alt="Burger">
+        <h3>Cheese Burger</h3>
+        <p>₹180</p>
+        <button onclick="addToCart('Cheese Burger', 180)">Add to Cart 🛒</button>
+      </div>
+      <div class="food">
+        <img src="FR.jpeg" alt="Fried Rice">
+        <h3>Veg Fried Rice</h3>
+        <p>₹150</p>
+        <button onclick="addToCart('Veg Fried Rice', 150)">Add to Cart 🛒</button>
+      </div>
+      <div class="food">
+        <img src="IC.jpg" alt="Ice Cream">
+        <h3>Chocolate Ice Cream</h3>
+        <p>₹120</p>
+        <button onclick="addToCart('Chocolate Ice Cream', 120)">Add to Cart 🛒</button>
+      </div>
+      <div class="food">
+  <img src="CB.jpeg" alt="Chicken Biryani">
+  <h3>Chicken Biryani</h3>
+  <p>₹320</p>
+  <button onclick="addToCart('Chicken Biryani', 320)">Add to Cart 🛒</button>
+</div>
+
+<div class="food">
+  <img src="NP.jpeg" alt="Naan with Paneer Butter Masala">
+  <h3>Naan with Paneer Butter Masala</h3>
+  <p>₹280</p>
+  <button onclick="addToCart('Naan with Paneer Butter Masala', 280)">Add to Cart 🛒</button>
+</div>
+
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" class="about">
+    <h2>📖 About Foodify</h2>
+    <p>Foodify brings your favorite meals right to your doorstep. Partnered with top restaurants, we ensure fast delivery, hot food, and happy customers 🍱✨.</p>
+  </section>
+
+  <!-- SERVICES -->
+  <section id="services" class="services">
+    <h2>🚴‍♂️ Our Services</h2>
+    <ul>
+      🍴 Online Food Ordering
+      🚚 Fast Doorstep Delivery
+      💳 Secure Online Payments
+    </ul>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="contact">
+    <h2>📞 Contact Us</h2>
+    <form id="contactForm">
+      <input type="text" placeholder="Your Name" required>
+      <input type="email" placeholder="Your Email" required>
+      <textarea placeholder="Message" required></textarea>
+      <button type="submit">Send Message 📩</button>
+    </form>
+    <address>
+      <p>🏠 45 Food Street, TastyTown</p>
+      <p>📧 support@foodify.com</p>
+    </address>
+  </section>
+
+  <!-- CART SECTION -->
+  <section class="cart" id="cart">
+    <h2>🛒 Your Cart</h2>
+    <ul id="cartItems"></ul>
+    <h3 id="totalPrice">Total: ₹0</h3>
+    <button class="checkout-btn" onclick="checkout()">Proceed to Checkout 💳</button>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 🍔 Foodify | Fresh Food, Fast Delivery 🚴‍♀️</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
